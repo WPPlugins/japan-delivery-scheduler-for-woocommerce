@@ -1,5 +1,5 @@
 === Japan Delivery Scheduler for WooCommerce ===
-Contributors: PNH Inc
+Contributors: pnhkanri
 Tags: woocommerce, delivery date, delivery time, japan, shipping
 Requires at least: 6.6
 Tested up to: 7.1
