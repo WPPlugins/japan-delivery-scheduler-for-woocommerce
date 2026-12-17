@@ -1,0 +1,587 @@
+# Copyright (C) 2026 PNH Inc
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Japan Delivery Scheduler for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/japan-delivery-scheduler\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T11:03:10+07:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: japan-delivery-scheduler\n"
+
+#. Plugin Name of the plugin
+#: japan-delivery-scheduler.php
+msgid "Japan Delivery Scheduler for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: japan-delivery-scheduler.php
+msgid "Manage shipping holidays on a calendar and let customers choose a preferred delivery date and time at checkout, calculated from your shipping schedule and Japanese holidays."
+msgstr ""
+
+#. Author of the plugin
+#: japan-delivery-scheduler.php
+msgid "PNH Inc"
+msgstr ""
+
+#. Author URI of the plugin
+#: japan-delivery-scheduler.php
+msgid "https://pnh.co.jp/"
+msgstr ""
+
+#. translators: %s: the site's current time zone, e.g. UTC+0.
+#: includes/admin/class-jpds-admin-notices.php:43
+#, php-format
+msgid "Your store address is in Japan, but the site time zone is %s, not Asia/Tokyo. The order cut-off time and delivery dates are calculated in the site time zone. Change it to Tokyo under Settings → General."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-notices.php:51
+msgid "Japanized for WooCommerce also has delivery date selection turned on, so checkout shows two delivery date fields. Turn off its delivery date setting."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-notices.php:54
+msgid "Japanized for WooCommerce also has delivery time selection turned on, so checkout shows two delivery time fields. Turn off its delivery time setting."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:76
+#: includes/admin/class-jpds-admin-page.php:77
+#: includes/admin/class-jpds-admin-page.php:235
+msgid "Shipping Holidays"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:91
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:169
+#: includes/admin/class-jpds-admin-page.php:409
+msgid "You do not have permission to change these settings."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:175
+#: assets/admin/admin.js:515
+msgid "Choose a CSV file to upload."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:178
+#: assets/admin/admin.js:519
+msgid "The file is too large (maximum 1 MB)."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:182
+msgid "Only .csv files can be imported."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:186
+#: includes/admin/class-jpds-admin-page.php:192
+msgid "The upload could not be read. Try again."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:237
+#: includes/checkout/class-jpds-checkout-field.php:163
+#: includes/class-jpds-date-formatter.php:130
+#: includes/class-jpds-date-formatter.php:188
+#: assets/blocks/checkout.js:173
+#: assets/blocks/checkout.js:183
+#: assets/blocks/editor.js:30
+msgid "Preferred delivery date"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:238
+msgid "Show a preferred delivery date field at checkout"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:239
+msgid "Customers must choose a delivery date"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:242
+msgid "Order cut-off time"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:243
+msgid "Orders placed before the cut-off time ship the same day; orders from the cut-off time on ship on the next shipping day. Orders placed on a shipping holiday also ship on the next shipping day."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:247
+msgid "Transit days"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:248
+msgid "Sets the number of days needed from the ship date to the earliest delivery date."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:252
+msgid "Selectable days"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:253
+msgid "Number of dates offered, starting at the earliest delivery date."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:257
+msgid "Unspecified date description"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:258
+#: includes/admin/class-jpds-admin-page.php:347
+#: includes/class-jpds-settings.php:186
+#: assets/blocks/editor.js:30
+#: assets/blocks/editor.js:31
+msgid "Not specified"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:261
+msgid "Date format"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:263
+msgid "Sets the date format of the preferred delivery date shown at checkout."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:273
+msgid "Shipping holiday calendar"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:274
+msgid "Click a date to make it a shipping holiday, or click a holiday to make it a shipping day."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:280
+msgid "Display period"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:281
+msgid "3 months back to 1 year ahead"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:284
+msgid "Shipping day"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:285
+msgid "Shipping holiday (weekly)"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:286
+msgid "Shipping holiday (individual)"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:287
+#: assets/admin/admin.js:276
+msgctxt "national holiday badge on the calendar"
+msgid "Hol"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:287
+#: assets/admin/admin.js:175
+msgid "National holiday"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:290
+msgid "Registered holidays"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:296
+msgid "Bulk closed-day settings"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:310
+#: assets/admin/admin.js:322
+msgid "National holidays"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:314
+msgid "To use national holidays, import holiday data."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:320
+msgid "Import national holidays from CSV"
+msgstr ""
+
+#. translators: %s: link to the Cabinet Office holiday page.
+#: includes/admin/class-jpds-admin-page.php:325
+#, php-format
+msgid "The official list is published by the Cabinet Office: %s"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:326
+msgid "Cabinet Office: National Holidays"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:332
+msgid "Load CSV"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:336
+msgid "Delete holiday data"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:341
+#: includes/checkout/class-jpds-checkout-field.php:164
+#: includes/class-jpds-date-formatter.php:136
+#: includes/class-jpds-date-formatter.php:193
+#: assets/blocks/checkout.js:175
+#: assets/blocks/checkout.js:195
+#: assets/blocks/editor.js:31
+msgid "Preferred delivery time"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:342
+msgid "Show a preferred delivery time field at checkout"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:343
+msgid "Customers must choose a delivery time"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:346
+msgid "Unspecified Time description"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:351
+msgid "Time slots"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:352
+msgid "Shown to customers in this order. Edit them to match your carrier."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:354
+msgid "Add time slot"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:359
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:485
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-jpds-admin-page.php:488
+msgid "The settings were not saved: add at least one delivery time slot, or turn time slot selection off. The calendar was saved."
+msgstr ""
+
+#: includes/admin/class-jpds-order-admin.php:77
+msgid "Delivery Schedule"
+msgstr ""
+
+#: includes/admin/class-jpds-order-admin.php:131
+msgid "Date"
+msgstr ""
+
+#: includes/admin/class-jpds-order-admin.php:134
+msgid "Clear"
+msgstr ""
+
+#: includes/admin/class-jpds-order-admin.php:137
+msgid "Time"
+msgstr ""
+
+#. translators: 1: previous date, 2: new date.
+#: includes/admin/class-jpds-order-admin.php:188
+#, php-format
+msgid "Preferred delivery date changed from %1$s to %2$s."
+msgstr ""
+
+#. translators: 1: previous time slot, 2: new time slot.
+#: includes/admin/class-jpds-order-admin.php:210
+#, php-format
+msgid "Preferred delivery time changed from %1$s to %2$s."
+msgstr ""
+
+#: includes/admin/class-jpds-order-admin.php:234
+#: includes/admin/class-jpds-order-admin.php:238
+msgid "Preferred delivery"
+msgstr ""
+
+#. translators: %s: time slot label stored on the order.
+#: includes/admin/class-jpds-order-admin.php:305
+#, php-format
+msgid "%s (removed)"
+msgstr ""
+
+#: includes/checkout/class-jpds-blocks-checkout.php:252
+msgid "Preferred delivery date field."
+msgstr ""
+
+#: includes/checkout/class-jpds-blocks-checkout.php:266
+msgid "Preferred delivery time field."
+msgstr ""
+
+#: includes/checkout/class-jpds-blocks-checkout.php:288
+msgid "Preferred delivery date (Y-m-d), empty for not specified."
+msgstr ""
+
+#: includes/checkout/class-jpds-blocks-checkout.php:294
+msgid "Preferred delivery time slot id, empty for not specified."
+msgstr ""
+
+#: includes/checkout/class-jpds-checkout-field.php:169
+#: assets/blocks/checkout.js:61
+msgid "Please choose"
+msgstr ""
+
+#. translators: 1: first selectable date, 2: last selectable date.
+#: includes/checkout/class-jpds-checkout-field.php:186
+#, php-format
+msgid "The available delivery dates have changed. Please choose a date between %1$s and %2$s again."
+msgstr ""
+
+#: includes/checkout/class-jpds-classic-checkout.php:154
+msgid "required"
+msgstr ""
+
+#: includes/class-jpds-calculator.php:205
+#: assets/blocks/checkout.js:45
+msgid "Please choose a preferred delivery date."
+msgstr ""
+
+#: includes/class-jpds-calculator.php:216
+msgid "A preferred delivery date cannot be chosen at the moment."
+msgstr ""
+
+#. translators: 1: cut-off time such as 14:00, 2: first selectable date, 3: last selectable date.
+#: includes/class-jpds-calculator.php:227
+#, php-format
+msgid "The order cut-off time (%1$s) has passed. Please choose a preferred delivery date between %2$s and %3$s."
+msgstr ""
+
+#. translators: 1: first selectable date, 2: last selectable date.
+#: includes/class-jpds-calculator.php:239
+#, php-format
+msgid "Please choose a preferred delivery date between %1$s and %2$s."
+msgstr ""
+
+#: includes/class-jpds-csv-parser.php:112
+msgid "The file could not be read. Save it as UTF-8 or Shift_JIS CSV and try again."
+msgstr ""
+
+#: includes/class-jpds-csv-parser.php:127
+msgid "This server cannot convert Shift_JIS files (the PHP mbstring and iconv extensions are both missing). Save the CSV as UTF-8 and try again."
+msgstr ""
+
+#. translators: %s: abbreviated weekday name after a date. Japanese uses full-width parentheses without a space: （%s）
+#: includes/class-jpds-date-formatter.php:91
+#: assets/admin/admin.js:73
+#, php-format,js-format
+msgid " (%s)"
+msgstr ""
+
+#: includes/class-jpds-date-formatter.php:182
+#: assets/blocks/checkout.js:171
+msgid "Preferred delivery date and time"
+msgstr ""
+
+#: includes/class-jpds-order-display.php:178
+msgid "Delivery details"
+msgstr ""
+
+#. translators: 1: label such as "Preferred delivery date", 2: value. Japanese uses a full-width colon: %1$s：%2$s
+#: includes/class-jpds-order-display.php:221
+#: includes/class-jpds-order-display.php:232
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/class-jpds-plugin.php:180
+msgid "Japan Delivery Scheduler for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-jpds-settings.php:81
+msgid "Morning"
+msgstr ""
+
+#: includes/class-jpds-settings.php:85
+msgid "14:00–16:00"
+msgstr ""
+
+#: includes/class-jpds-settings.php:89
+msgid "16:00–18:00"
+msgstr ""
+
+#: includes/class-jpds-settings.php:93
+msgid "18:00–20:00"
+msgstr ""
+
+#: includes/class-jpds-settings.php:97
+msgid "19:00–21:00"
+msgstr ""
+
+#. translators: PHP date format of a delivery date with the year. Japanese: Y年n月j日
+#: includes/class-jpds-settings.php:109
+msgctxt "delivery date format"
+msgid "F j, Y"
+msgstr ""
+
+#. translators: PHP date format of a delivery date without the year. Japanese: n月j日
+#: includes/class-jpds-settings.php:111
+msgctxt "delivery date format"
+msgid "F j"
+msgstr ""
+
+#: includes/class-jpds-settings.php:199
+#: assets/admin/admin.js:577
+msgid "Add at least one delivery time slot, or turn time slot selection off."
+msgstr ""
+
+#: includes/class-jpds-time-slots.php:82
+#: assets/blocks/checkout.js:46
+msgid "Please choose a preferred delivery time."
+msgstr ""
+
+#: includes/class-jpds-time-slots.php:87
+msgid "Please choose your preferred delivery time again."
+msgstr ""
+
+#: assets/admin/admin.js:178
+msgid "Shipping holiday"
+msgstr ""
+
+#: assets/admin/admin.js:194
+msgid "Previous month"
+msgstr ""
+
+#. translators: 1: year, 2: month name.
+#: assets/admin/admin.js:201
+#, js-format
+msgid "%2$s %1$d"
+msgstr ""
+
+#: assets/admin/admin.js:206
+msgid "Next month"
+msgstr ""
+
+#: assets/admin/admin.js:217
+msgid "Today"
+msgstr ""
+
+#: assets/admin/admin.js:316
+msgid "Weekly"
+msgstr ""
+
+#: assets/admin/admin.js:319
+msgid "Individual"
+msgstr ""
+
+#: assets/admin/admin.js:338
+msgid "No holiday data is registered."
+msgstr ""
+
+#. translators: %s: today's date.
+#: assets/admin/admin.js:342
+#, js-format
+msgid "Last holiday data import: %s (not saved yet)"
+msgstr ""
+
+#. translators: %s: date of the last import.
+#: assets/admin/admin.js:346
+#, js-format
+msgid "Last holiday data import: %s"
+msgstr ""
+
+#: assets/admin/admin.js:348
+msgid "Holiday data is registered (import date unknown)."
+msgstr ""
+
+#: assets/admin/admin.js:376
+msgid "Delete all holiday data from today on? The change is kept when you click \"Save settings\"."
+msgstr ""
+
+#: assets/admin/admin.js:383
+msgid "Holiday data from today on was deleted. Click \"Save settings\" to keep the change."
+msgstr ""
+
+#. translators: %d: position of the time slot in the list.
+#: assets/admin/admin.js:434
+#, js-format
+msgid "Time slot %d label"
+msgstr ""
+
+#: assets/admin/admin.js:442
+msgid "Move up"
+msgstr ""
+
+#: assets/admin/admin.js:443
+msgid "Move down"
+msgstr ""
+
+#: assets/admin/admin.js:452
+msgid "Remove"
+msgstr ""
+
+#: assets/admin/admin.js:454
+msgid "No time slots yet."
+msgstr ""
+
+#. translators: %d: number of holidays.
+#: assets/admin/admin.js:499
+#, js-format
+msgid "%d holidays imported into the calendar. Click \"Save settings\" to keep them."
+msgstr ""
+
+#: assets/admin/admin.js:502
+msgid "These lines could not be read and were skipped:"
+msgstr ""
+
+#. translators: 1: line number, 2: line content.
+#: assets/admin/admin.js:505
+#, js-format
+msgid "Line %1$d: %2$s"
+msgstr ""
+
+#: assets/admin/admin.js:523
+msgid "Importing replaces the holidays from today on with the ones in the file. Past holidays are kept."
+msgstr ""
+
+#: assets/admin/admin.js:537
+msgid "The file has no holidays from today on, so nothing was imported."
+msgstr ""
+
+#: assets/admin/admin.js:543
+msgid "The file could not be read."
+msgstr ""
+
+#: assets/admin/admin.js:546
+msgid "The file could not be uploaded. Check your connection and try again."
+msgstr ""
+
+#: assets/blocks/editor.js:32
+msgid "Dates are calculated from Shipping Holidays settings. The time field shows only when time slots are turned on."
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block title"
+msgid "Preferred delivery date and time"
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block description"
+msgid "Lets customers choose a preferred delivery date and time slot, calculated from your shipping holidays."
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block keyword"
+msgid "delivery"
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block keyword"
+msgid "date"
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block keyword"
+msgid "time"
+msgstr ""
+
+#: blocks/delivery-date/block.json
+msgctxt "block keyword"
+msgid "japan"
+msgstr ""

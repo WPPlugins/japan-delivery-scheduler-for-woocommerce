@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "japan-delivery-scheduler/delivery-date",
+	"version": "1.0.0",
+	"title": "Preferred delivery date and time",
+	"description": "Lets customers choose a preferred delivery date and time slot, calculated from your shipping holidays.",
+	"category": "woocommerce",
+	"keywords": [ "delivery", "date", "time", "japan" ],
+	"textdomain": "japan-delivery-scheduler",
+	"parent": [ "woocommerce/checkout-fields-block" ],
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"attributes": {
+		"className": {
+			"type": "string",
+			"default": ""
+		},
+		"lock": {
+			"type": "object",
+			"default": {
+				"remove": false,
+				"move": false
+			}
+		}
+	}
+}
